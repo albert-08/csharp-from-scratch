@@ -1,0 +1,15 @@
+C:\Users\alber\csharp-from-scratch\MetodosArraysLists\bin\Debug\net10.0\MetodosArraysLists.exe
+C:\Users\alber\csharp-from-scratch\MetodosArraysLists\bin\Debug\net10.0\MetodosArraysLists.deps.json
+C:\Users\alber\csharp-from-scratch\MetodosArraysLists\bin\Debug\net10.0\MetodosArraysLists.runtimeconfig.json
+C:\Users\alber\csharp-from-scratch\MetodosArraysLists\bin\Debug\net10.0\MetodosArraysLists.dll
+C:\Users\alber\csharp-from-scratch\MetodosArraysLists\bin\Debug\net10.0\MetodosArraysLists.pdb
+C:\Users\alber\csharp-from-scratch\MetodosArraysLists\obj\Debug\net10.0\MetodosArraysLists.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alber\csharp-from-scratch\MetodosArraysLists\obj\Debug\net10.0\MetodosArraysLists.AssemblyInfoInputs.cache
+C:\Users\alber\csharp-from-scratch\MetodosArraysLists\obj\Debug\net10.0\MetodosArraysLists.AssemblyInfo.cs
+C:\Users\alber\csharp-from-scratch\MetodosArraysLists\obj\Debug\net10.0\MetodosArraysLists.csproj.CoreCompileInputs.cache
+C:\Users\alber\csharp-from-scratch\MetodosArraysLists\obj\Debug\net10.0\MetodosArraysLists.sourcelink.json
+C:\Users\alber\csharp-from-scratch\MetodosArraysLists\obj\Debug\net10.0\MetodosArraysLists.dll
+C:\Users\alber\csharp-from-scratch\MetodosArraysLists\obj\Debug\net10.0\refint\MetodosArraysLists.dll
+C:\Users\alber\csharp-from-scratch\MetodosArraysLists\obj\Debug\net10.0\MetodosArraysLists.pdb
+C:\Users\alber\csharp-from-scratch\MetodosArraysLists\obj\Debug\net10.0\MetodosArraysLists.genruntimeconfig.cache
+C:\Users\alber\csharp-from-scratch\MetodosArraysLists\obj\Debug\net10.0\ref\MetodosArraysLists.dll

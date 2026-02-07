@@ -1,1 +1,0 @@
-# csharp-from-scratch
